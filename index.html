@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mohamadou Ciré Barry — Développeur Fullstack &amp; Mobile</title>
+<meta name="description" content="Développeur Fullstack & Mobile freelance. Je conçois des applications web et mobiles performantes — de l'idée au déploiement. React, React Native, Node.js.">
+<meta name="author" content="Mohamadou Ciré Barry">
+<meta name="theme-color" content="#1A56DB">
+
+<!-- Open Graph / réseaux sociaux -->
+<!-- TODO: remplacer l'URL par celle du site une fois déployé -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mohamadou Ciré Barry — Développeur Fullstack & Mobile">
+<meta property="og:description" content="Développeur Fullstack & Mobile freelance. Applications web et mobiles, de l'idée au déploiement.">
+<meta property="og:image" content="assets/img/barry-koumy.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="canonical" href="https://barrykoumy.dev/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231A56DB'/><text x='50' y='70' font-size='54' font-family='Georgia,serif' font-weight='700' fill='white' text-anchor='middle'>BK</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+<header>
+  <nav aria-label="Navigation principale">
+    <a class="nav-logo" href="#accueil">Barry<span>Koumy</span></a>
+
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
+      <span class="burger"></span>
+    </button>
+
+    <div class="nav-links" id="nav-menu">
+      <a href="#accueil">Accueil</a>
+      <a href="#competences">Compétences</a>
+      <a href="#projets">Projets</a>
+      <a href="#contact" class="nav-cta">Me contacter</a>
+      <button class="theme-toggle" type="button" aria-label="Basculer le thème sombre" title="Thème clair / sombre">
+        <span class="theme-icon-light" aria-hidden="true">🌙</span>
+        <span class="theme-icon-dark" aria-hidden="true">☀️</span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ══════════ HERO ══════════ -->
+  <section id="accueil" class="hero-wrap">
+    <div class="hero">
+      <div class="hero-text reveal">
+        <p class="badge">Disponible pour missions freelance</p>
+        <h1>Mohamadou Ciré <em>Barry</em></h1>
+        <p class="hero-sub">Développeur Fullstack &amp; Mobile. Je crée des applications web et mobiles performantes — de l'idée au déploiement.</p>
+        <div class="hero-btns">
+          <a class="btn-primary" href="#projets">Voir mes projets</a>
+          <!-- TODO: déposer le CV dans assets/cv-barry-koumy.pdf -->
+          <a class="btn-secondary" href="assets/cv-barry-koumy.pdf" download>Télécharger CV <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="avatar-wrap">
+          <div class="avatar-bg">
+            <img src="assets/img/barry-koumy.jpg"
+                 alt="Portrait de Mohamadou Ciré Barry"
+                 width="280" height="280" fetchpriority="high">
+          </div>
+          <p class="floating-card card-top">📱 React Native</p>
+          <p class="floating-card card-bottom">⚡ Node.js &amp; API</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ STATS ══════════ -->
+  <section class="stats" aria-label="Chiffres clés">
+    <div class="stat">
+      <p class="stat-num" data-count="5">0<span>+</span></p>
+      <p class="stat-label">Projets livrés</p>
+    </div>
+    <div class="stat">
+      <p class="stat-num" data-count="100">0<span>%</span></p>
+      <p class="stat-label">Clients satisfaits</p>
+    </div>
+  </section>
+
+  <!-- ══════════ COMPÉTENCES ══════════ -->
+  <section id="competences" class="section">
+    <div class="reveal">
+      <p class="section-label">Compétences</p>
+      <h2>Ce que je maîtrise</h2>
+      <p class="section-sub">Technologies utilisées au quotidien sur des projets réels.</p>
+    </div>
+
+    <div class="skills-grid">
+      <article class="skill-card reveal">
+        <h3 class="skill-cat">Frontend</h3>
+        <ul class="skill-tags">
+          <li class="tag">React</li>
+          <li class="tag">Vue.js</li>
+          <li class="tag">HTML/CSS</li>
+          <li class="tag">TypeScript</li>
+        </ul>
+      </article>
+      <article class="skill-card reveal">
+        <h3 class="skill-cat">Backend</h3>
+        <ul class="skill-tags">
+          <li class="tag">Node.js</li>
+          <li class="tag">Express</li>
+          <li class="tag">Python</li>
+          <li class="tag">REST API</li>
+        </ul>
+      </article>
+      <article class="skill-card reveal">
+        <h3 class="skill-cat">Mobile</h3>
+        <ul class="skill-tags">
+          <li class="tag">React Native</li>
+          <li class="tag">Flutter</li>
+          <li class="tag">Expo</li>
+        </ul>
+      </article>
+      <article class="skill-card reveal">
+        <h3 class="skill-cat">Base de données &amp; Cloud</h3>
+        <ul class="skill-tags">
+          <li class="tag">MongoDB</li>
+          <li class="tag">PostgreSQL</li>
+          <li class="tag">Firebase</li>
+          <li class="tag">Supabase</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ══════════ PROJETS ══════════ -->
+  <section id="projets" class="section section--tight">
+    <div class="reveal">
+      <p class="section-label">Projets</p>
+      <h2>Travaux récents</h2>
+      <p class="section-sub">Applications livrées pour des clients ou projets personnels.</p>
+    </div>
+
+    <div class="projects-grid">
+      <article class="project-card reveal">
+        <div class="project-thumb thumb-1">
+          <img src="assets/img/projects/famou.png" alt="Logo FAMOU" width="76" height="76" loading="lazy">
+        </div>
+        <div class="project-body">
+          <p class="project-type">Web &amp; Mobile • Gestion</p>
+          <h3 class="project-title">FAMOU — Gestion Pro</h3>
+          <p class="project-desc">Suite de gestion commerciale pour PME : caisse (POS), facturation et devis avec TVA multi-taux, clients, stock et trésorerie. <strong>4 applications Android</strong> générées depuis un seul code source, fonctionnant 100 % hors-ligne.</p>
+          <div class="project-foot">
+            <ul class="project-stack">
+              <li class="stack-tag">React</li>
+              <li class="stack-tag">Dexie</li>
+              <li class="stack-tag">Supabase</li>
+              <li class="stack-tag">Capacitor</li>
+            </ul>
+            <span class="project-status">Dépôt privé</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-thumb thumb-2">
+          <img src="assets/img/projects/alberciam.png" alt="Logo Alberciam" width="76" height="76" loading="lazy">
+        </div>
+        <div class="project-body">
+          <p class="project-type">PWA • Gestion des ventes</p>
+          <h3 class="project-title">Alberciam</h3>
+          <p class="project-desc">PWA de gestion des ventes déployée pour un campus en Guinée : installable sur mobile, notifications locales, synchronisation Supabase, également distribuée en application Android signée.</p>
+          <div class="project-foot">
+            <ul class="project-stack">
+              <li class="stack-tag">React</li>
+              <li class="stack-tag">Vite</li>
+              <li class="stack-tag">Supabase</li>
+              <li class="stack-tag">PWA</li>
+            </ul>
+            <span class="project-status">Dépôt privé</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-thumb thumb-3">
+          <img src="assets/img/projects/sermons.png" alt="Logo Bibliothèque de Sermons" width="76" height="76" loading="lazy">
+        </div>
+        <div class="project-body">
+          <p class="project-type">Mobile • Lecture</p>
+          <h3 class="project-title">Bibliothèque de Sermons</h3>
+          <p class="project-desc">Application de consultation de sermons bilingue français / arabe : lecteur PDF intégré, recherche et interface entièrement traduite. Publiée en APK et bundle Android signé (v1.2.0).</p>
+          <div class="project-foot">
+            <ul class="project-stack">
+              <li class="stack-tag">React</li>
+              <li class="stack-tag">TypeScript</li>
+              <li class="stack-tag">pdf.js</li>
+              <li class="stack-tag">Capacitor</li>
+            </ul>
+            <div class="project-links">
+              <a class="project-link" href="https://barry-koumy.github.io/Sermons/"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Voir la démo en ligne de Bibliothèque de Sermons">Démo <span aria-hidden="true">↗</span></a>
+              <a class="project-link project-link--muted" href="https://github.com/Barry-Koumy/Sermons"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Code source de Bibliothèque de Sermons sur GitHub">Code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-thumb thumb-4">
+          <img src="assets/img/projects/superlife.png" alt="Logo Superlife Assistant" width="76" height="76" loading="lazy">
+        </div>
+        <div class="project-body">
+          <p class="project-type">Web • Backend &amp; App</p>
+          <h3 class="project-title">Superlife Assistant</h3>
+          <p class="project-desc">Plateforme de gestion de comptes pour un réseau de distribution : authentification, boîte de réception unifiée, portefeuille de points, abonnements et quotas, espace leader. Backend Node/PostgreSQL avec tâches planifiées.</p>
+          <div class="project-foot">
+            <ul class="project-stack">
+              <li class="stack-tag">Node.js</li>
+              <li class="stack-tag">Express</li>
+              <li class="stack-tag">PostgreSQL</li>
+              <li class="stack-tag">PWA</li>
+            </ul>
+            <a class="project-link" href="https://superlife-app.vercel.app"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="Voir la démo en ligne de Superlife Assistant">Démo <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card reveal">
+        <div class="project-thumb thumb-5" aria-hidden="true">📚</div>
+        <div class="project-body">
+          <p class="project-type">Web • Bibliothèque numérique</p>
+          <h3 class="project-title">WEB GUINEE</h3>
+          <p class="project-desc">Bibliothèque numérique du patrimoine du Fouta-Djallon : catalogue de 227 ouvrages et 62 auteurs, navigation par auteur et par rubrique.</p>
+          <div class="project-foot">
+            <ul class="project-stack">
+              <li class="stack-tag">React</li>
+              <li class="stack-tag">Vite</li>
+              <li class="stack-tag">React Router</li>
+            </ul>
+            <div class="project-links">
+              <a class="project-link" href="https://barry-koumy.github.io/webguinnee/"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Voir la démo en ligne de WEB GUINEE">Démo <span aria-hidden="true">↗</span></a>
+              <a class="project-link project-link--muted" href="https://github.com/Barry-Koumy/webguinnee"
+                 target="_blank" rel="noopener noreferrer"
+                 aria-label="Code source de WEB GUINEE sur GitHub">Code <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ══════════ CONTACT ══════════ -->
+  <section id="contact" class="section section--tight">
+    <div class="contact-box reveal">
+      <div>
+        <h2>Travaillons ensemble</h2>
+        <p>Tu as un projet web ou mobile ? Je suis disponible pour des missions freelance — court ou long terme.</p>
+        <a class="btn-primary" href="mailto:barrymohamadoucire@gmail.com?subject=Projet%20freelance">Discutons de ton projet <span aria-hidden="true">↗</span></a>
+      </div>
+
+      <ul class="contact-items">
+        <li>
+          <a class="contact-item" href="mailto:barrymohamadoucire@gmail.com">
+            <span class="contact-icon" aria-hidden="true">✉️</span>
+            <span class="contact-info">
+              <span class="contact-label">Email</span>
+              <span class="contact-val">barrymohamadoucire@gmail.com</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="contact-item" href="https://wa.me/905345191894" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon" aria-hidden="true">💬</span>
+            <span class="contact-info">
+              <span class="contact-label">WhatsApp</span>
+              <span class="contact-val">+90 534 519 18 94</span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="contact-item" href="https://github.com/Barry-Koumy" target="_blank" rel="noopener noreferrer">
+            <span class="contact-icon" aria-hidden="true">🐙</span>
+            <span class="contact-info">
+              <span class="contact-label">GitHub</span>
+              <span class="contact-val">github.com/Barry-Koumy</span>
+            </span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>© <span id="year">2026</span> Mohamadou Ciré Barry — Barry Koumy</p>
+  <p>Développeur Fullstack &amp; Mobile Freelance</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
