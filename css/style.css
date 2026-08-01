@@ -363,6 +363,11 @@ h1 em { font-style: normal; color: var(--blue); }
 .stats {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  /* Même colonne que .section / .hero-wrap / footer : sans ces deux lignes le
+     bandeau occupait toute la largeur de l'écran et les chiffres ne
+     s'alignaient pas sur la marge du reste de la page. */
+  max-width: var(--max-w);
+  margin: 0 auto;
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
 }
