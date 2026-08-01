@@ -1,10 +1,6 @@
 # Configuration locale de l'agent
 .claude/
 
-# Fichiers de travail non destinés au site
-WhatsApp Image*.jpeg
-barry_koumy_portfolio.html
-
 # Système
 Thumbs.db
 desktop.ini
