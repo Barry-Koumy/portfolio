@@ -32,6 +32,7 @@
   --thumb-3: #FFF7ED;
   --thumb-4: #FAF5FF;
   --thumb-5: #FEF2F2;
+  --thumb-6: #ECFEFF;
 
   --shadow-sm: 0 4px 20px rgba(0, 0, 0, .08);
   --shadow-lg: 0 12px 40px rgba(0, 0, 0, .1);
@@ -60,6 +61,7 @@
   --thumb-3: #33251A;
   --thumb-4: #241B33;
   --thumb-5: #331B1B;
+  --thumb-6: #163033;
 
   --shadow-sm: 0 4px 20px rgba(0, 0, 0, .4);
   --shadow-lg: 0 12px 40px rgba(0, 0, 0, .5);
@@ -489,6 +491,7 @@ h3 { font-size: 1rem; }
 .thumb-3 { background: var(--thumb-3); }
 .thumb-4 { background: var(--thumb-4); }
 .thumb-5 { background: var(--thumb-5); }
+.thumb-6 { background: var(--thumb-6); }
 
 .project-body {
   padding: 1.25rem 1.5rem;
