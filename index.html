@@ -1,52 +1,65 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Mohamadou Ciré Barry — Développeur Fullstack &amp; Mobile</title>
-<meta name="description" content="Développeur Fullstack & Mobile freelance. Je conçois des applications web et mobiles performantes — de l'idée au déploiement. React, React Native, Node.js.">
+<title>Mohamadou Ciré Barry — Fondateur de FAMOU, développeur Fullstack &amp; Mobile</title>
+<meta name="description" content="Développeur guinéen fullstack et mobile, fondateur de FAMOU (gestion des commerces, publiée sur le Microsoft Store). Applications web, mobiles et Windows qui marchent même sans connexion.">
 <meta name="author" content="Mohamadou Ciré Barry">
-<meta name="theme-color" content="#1A56DB">
+<meta name="theme-color" content="#0b0f17">
 
-<!-- Open Graph / réseaux sociaux -->
+<!-- Aperçu partagé sur WhatsApp, LinkedIn, Facebook -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Mohamadou Ciré Barry — Développeur Fullstack & Mobile">
-<meta property="og:description" content="Développeur Fullstack & Mobile freelance. Applications web et mobiles, de l'idée au déploiement.">
+<meta property="og:title" content="Mohamadou Ciré Barry — Fondateur de FAMOU">
+<meta property="og:description" content="Développeur fullstack et mobile guinéen. Des logiciels utilisés par de vrais commerces : web, mobile, Windows.">
 <meta property="og:url" content="https://barry-koumy.github.io/portfolio/">
-<meta property="og:image" content="https://barry-koumy.github.io/portfolio/assets/img/barry-koumy.jpg">
+<meta property="og:image" content="https://barry-koumy.github.io/portfolio/assets/img/og.jpg">
 <meta property="og:locale" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 
 <link rel="canonical" href="https://barry-koumy.github.io/portfolio/">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231A56DB'/><text x='50' y='70' font-size='54' font-family='Georgia,serif' font-weight='700' fill='white' text-anchor='middle'>BK</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230b0f17'/><text x='50' y='66' font-size='46' font-family='Arial,sans-serif' font-weight='800' fill='%23f5b83d' text-anchor='middle'>MB</text></svg>">
+
+<!-- Thème choisi appliqué avant l'affichage, pour éviter un éclair blanc -->
+<script>
+  try {
+    const t = localStorage.getItem('theme');
+    document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  } catch { /* mode privé : sombre par défaut */ }
+</script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 <a class="skip-link" href="#main">Aller au contenu</a>
+<div class="drapeau" aria-hidden="true"><span></span><span></span><span></span></div>
 
-<header>
-  <nav aria-label="Navigation principale">
-    <a class="nav-logo" href="#accueil">Barry<span>Koumy</span></a>
+<header class="nav-wrap">
+  <nav class="nav" aria-label="Navigation principale">
+    <a class="nav-logo" href="#accueil" aria-label="Accueil">
+      <span class="logo-mark">MB</span>
+      <span class="logo-text">Mohamadou Ciré Barry</span>
+    </a>
 
     <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Ouvrir le menu">
       <span class="burger"></span>
     </button>
 
     <div class="nav-links" id="nav-menu">
-      <a href="#accueil">Accueil</a>
-      <a href="#competences">Compétences</a>
+      <a href="#famou">FAMOU</a>
       <a href="#projets">Projets</a>
+      <a href="#services">Services</a>
+      <a href="#parcours">Parcours</a>
       <a href="#contact" class="nav-cta">Me contacter</a>
-      <button class="theme-toggle" type="button" aria-label="Basculer le thème sombre" title="Thème clair / sombre">
-        <span class="theme-icon-light" aria-hidden="true">🌙</span>
-        <span class="theme-icon-dark" aria-hidden="true">☀️</span>
+      <button class="theme-toggle" type="button" aria-label="Basculer le thème clair / sombre" title="Thème clair / sombre">
+        <svg class="ico-lune" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="ico-soleil" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M1.5 12h3M19.5 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
       </button>
     </div>
   </nav>
@@ -54,310 +67,292 @@
 
 <main id="main">
 
-  <!-- ══════════ HERO ══════════ -->
-  <section id="accueil" class="hero-wrap">
-    <div class="hero">
-      <div class="hero-text reveal">
-        <p class="badge">Fondateur de FAMOU · Développeur guinéen</p>
-        <h1>Mohamadou Ciré <em>Barry</em></h1>
-        <p class="hero-sub">Développeur Fullstack &amp; Mobile, fondateur de <strong>FAMOU</strong>, la gestion simple pour les commerces guinéens. Je crée des applications web et mobiles — de l'idée au déploiement.</p>
-        <div class="hero-btns">
-          <a class="btn-primary" href="#projets">Voir mes projets</a>
-          <a class="btn-secondary" href="#contact">Me contacter</a>
-          <!-- Bouton « Télécharger CV » retiré : le PDF n'existe pas encore.
-               Le remettre en déposant assets/cv-barry-koumy.pdf :
-               <a class="btn-secondary" href="assets/cv-barry-koumy.pdf" download>Télécharger CV <span aria-hidden="true">↓</span></a> -->
+  <!-- ══════════ ACCUEIL ══════════ -->
+  <section id="accueil" class="hero">
+    <div class="hero-grid wrap">
+      <div class="hero-text">
+        <p class="pill reveal"><span class="point-vert" aria-hidden="true"></span> Disponible pour des missions · à distance</p>
+        <h1 class="reveal">Je construis des logiciels <em>utilisés</em> par de vrais commerces.</h1>
+        <p class="hero-sub reveal">Développeur fullstack &amp; mobile guinéen, fondateur de <strong>FAMOU</strong>. De l'idée à l'application publiée : web, mobile et Windows, même là où internet coupe.</p>
+        <div class="hero-btns reveal">
+          <a class="btn btn-or" href="#famou">Découvrir FAMOU <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ligne" href="assets/CV-Mohamadou-Cire-Barry.pdf" target="_blank" rel="noopener">Mon CV (PDF) <span aria-hidden="true">↓</span></a>
         </div>
+        <ul class="preuves reveal" aria-label="En bref">
+          <li><b>6+</b><span>projets livrés<br>depuis 2023</span></li>
+          <li><b>1</b><span>startup fondée,<br>déjà des abonnés</span></li>
+          <li><b>3</b><span>plateformes :<br>web, Android, Windows</span></li>
+        </ul>
       </div>
 
-      <div class="hero-visual reveal">
-        <div class="avatar-wrap">
-          <div class="avatar-bg">
-            <img src="assets/img/barry-koumy.jpg"
-                 alt="Portrait de Mohamadou Ciré Barry"
-                 width="280" height="280" fetchpriority="high">
+      <div class="hero-visuel reveal">
+        <figure class="portrait">
+          <img src="assets/img/barry-koumy.jpg" alt="Portrait de Mohamadou Ciré Barry" width="591" height="709" fetchpriority="high">
+          <figcaption>
+            <b>Mohamadou Ciré Barry</b>
+            <span>Fondateur &amp; développeur · FAMOU</span>
+          </figcaption>
+        </figure>
+        <a class="puce puce-store" href="https://apps.microsoft.com/detail/9N7GZ2SN37P1" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="9.5" height="9.5" fill="#f25022"/><rect x="12.5" y="2" width="9.5" height="9.5" fill="#7fba00"/><rect x="2" y="12.5" width="9.5" height="9.5" fill="#00a4ef"/><rect x="12.5" y="12.5" width="9.5" height="9.5" fill="#ffb900"/></svg>
+          <span><small>Publié sur le</small>Microsoft Store</span>
+        </a>
+        <div class="puce puce-code" aria-hidden="true">
+          <code><i>const</i> famou = {<br>&nbsp; horsConnexion: <u>true</u>,<br>&nbsp; synchro: <u>true</u>,<br>&nbsp; pays: <s>"Guinée"</s><br>}</code>
+        </div>
+      </div>
+    </div>
+
+    <div class="defile" aria-label="Technologies">
+      <ul class="defile-piste">
+        <li>React</li><li>React Native</li><li>Node.js</li><li>PostgreSQL</li><li>Supabase</li><li>Next.js</li><li>TypeScript</li><li>PWA</li><li>Capacitor</li><li>Expo</li><li>Prisma</li><li>Dexie · hors connexion</li><li>Vercel</li><li>Playwright</li>
+        <li aria-hidden="true">React</li><li aria-hidden="true">React Native</li><li aria-hidden="true">Node.js</li><li aria-hidden="true">PostgreSQL</li><li aria-hidden="true">Supabase</li><li aria-hidden="true">Next.js</li><li aria-hidden="true">TypeScript</li><li aria-hidden="true">PWA</li><li aria-hidden="true">Capacitor</li><li aria-hidden="true">Expo</li><li aria-hidden="true">Prisma</li><li aria-hidden="true">Dexie · hors connexion</li><li aria-hidden="true">Vercel</li><li aria-hidden="true">Playwright</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ══════════ FAMOU ══════════ -->
+  <section id="famou" class="section">
+    <div class="wrap">
+      <div class="famou">
+        <div class="famou-texte">
+          <p class="label reveal">Ma startup · projet phare</p>
+          <h2 class="reveal">FAMOU, la gestion simple des commerces guinéens.</h2>
+          <blockquote class="constat reveal">
+            <b>91 %</b>
+            <span>des petites entreprises informelles en Guinée ne tiennent aucune comptabilité.<small>INS, enquête ENESIG 2018-2019</small></span>
+          </blockquote>
+          <p class="reveal">J'ai conçu et développé seul une suite complète pour qu'un boutiquier, une pharmacie ou un grossiste sache enfin ce qu'il vend, ce qu'il gagne et qui lui doit de l'argent. Elle fonctionne même sans internet et se synchronise dès que le réseau revient.</p>
+          <ul class="fonctions reveal">
+            <li>Caisse &amp; reçus</li><li>Stock &amp; alertes</li><li>Crédits clients</li><li>Trésorerie</li><li>Comptes d'employés</li><li>Rapports de rentabilité</li>
+          </ul>
+          <p class="editions reveal"><span>4 éditions</span> Commerce · Pharmacie · Dettes · Plusieurs boutiques</p>
+          <div class="hero-btns reveal">
+            <a class="btn btn-or" href="https://famou.vercel.app/" target="_blank" rel="noopener noreferrer">Voir le site <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ligne" href="https://apps.microsoft.com/detail/9N7GZ2SN37P1" target="_blank" rel="noopener noreferrer">Microsoft Store <span aria-hidden="true">↗</span></a>
           </div>
-          <p class="floating-card card-top">📱 React Native</p>
-          <p class="floating-card card-bottom">⚡ Node.js &amp; API</p>
+        </div>
+
+        <div class="famou-ecrans reveal">
+          <div class="scene">
+          <div class="ordi">
+            <div class="ordi-barre" aria-hidden="true"><i></i><i></i><i></i><span id="ecran-titre">FAMOU · Accueil</span></div>
+            <img id="ecran-img" src="assets/img/shots/famou-accueil.webp" alt="Écran d'accueil de FAMOU : ventes du jour, bénéfice, alertes de stock" width="1400" height="875" loading="lazy">
+          </div>
+          <div class="tel">
+            <img src="assets/img/shots/famou-tel-caisse.webp" alt="La caisse de FAMOU sur téléphone" width="420" height="909" loading="lazy">
+          </div>
+          </div>
+          <div class="onglets" role="tablist" aria-label="Écrans de FAMOU">
+            <button role="tab" aria-selected="true" data-src="assets/img/shots/famou-accueil.webp" data-titre="FAMOU · Accueil" data-alt="Écran d'accueil de FAMOU : ventes du jour, bénéfice, alertes de stock">Accueil</button>
+            <button role="tab" aria-selected="false" data-src="assets/img/shots/famou-caisse.webp" data-titre="FAMOU · Caisse" data-alt="La caisse de FAMOU : panier, paiement en espèces, mobile money ou à crédit">Caisse</button>
+            <button role="tab" aria-selected="false" data-src="assets/img/shots/famou-stock.webp" data-titre="FAMOU · Stock" data-alt="Le stock de FAMOU : quantités, prix, alertes de rupture">Stock</button>
+            <button role="tab" aria-selected="false" data-src="assets/img/shots/famou-dettes.webp" data-titre="FAMOU · Dettes clients" data-alt="Les dettes clients dans FAMOU : qui doit combien, depuis quand">Dettes</button>
+            <button role="tab" aria-selected="false" data-src="assets/img/shots/famou-rentabilite.webp" data-titre="FAMOU · Rentabilité" data-alt="Le rapport de rentabilité de FAMOU : marge et bénéfice par produit">Rentabilité</button>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- ══════════ STATS ══════════ -->
-  <section class="stats" aria-label="Chiffres clés">
-    <div class="stat">
-      <p class="stat-num" data-count="6">0<span>+</span></p>
-      <p class="stat-label">Projets livrés depuis 2023</p>
-    </div>
-  </section>
-
-  <!-- ══════════ COMPÉTENCES ══════════ -->
-  <section id="competences" class="section">
-    <div class="reveal">
-      <p class="section-label">Compétences</p>
-      <h2>Ce que je maîtrise</h2>
-      <p class="section-sub">Technologies utilisées au quotidien sur des projets réels.</p>
-    </div>
-
-    <div class="skills-grid">
-      <article class="skill-card reveal">
-        <h3 class="skill-cat">Frontend</h3>
-        <ul class="skill-tags">
-          <li class="tag">React</li>
-          <li class="tag">Next.js</li>
-          <li class="tag">HTML/CSS</li>
-          <li class="tag">TypeScript</li>
-        </ul>
-      </article>
-      <article class="skill-card reveal">
-        <h3 class="skill-cat">Backend</h3>
-        <ul class="skill-tags">
-          <li class="tag">Node.js</li>
-          <li class="tag">Express</li>
-          <li class="tag">REST API</li>
-        </ul>
-      </article>
-      <article class="skill-card reveal">
-        <h3 class="skill-cat">Mobile</h3>
-        <ul class="skill-tags">
-          <li class="tag">React Native</li>
-          <li class="tag">Expo</li>
-          <li class="tag">Capacitor</li>
-          <li class="tag">PWA</li>
-        </ul>
-      </article>
-      <article class="skill-card reveal">
-        <h3 class="skill-cat">Base de données &amp; Cloud</h3>
-        <ul class="skill-tags">
-          <li class="tag">PostgreSQL</li>
-          <li class="tag">Prisma</li>
-          <li class="tag">Supabase</li>
-          <li class="tag">Dexie (hors-ligne)</li>
-        </ul>
-      </article>
     </div>
   </section>
 
   <!-- ══════════ PROJETS ══════════ -->
-  <section id="projets" class="section section--tight">
-    <div class="reveal">
-      <p class="section-label">Projets</p>
-      <h2>Travaux récents</h2>
-      <p class="section-sub">Applications livrées pour des clients ou projets personnels.</p>
+  <section id="projets" class="section">
+    <div class="wrap">
+      <div class="entete reveal">
+        <p class="label">Projets livrés</p>
+        <h2>D'autres applications en ligne, à tester tout de suite.</h2>
+      </div>
+
+      <div class="projets">
+        <article class="projet reveal">
+          <a class="projet-ecran" href="https://alberciam-case-study.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir la démo d'Alberciam">
+            <span class="navig" aria-hidden="true"><i></i><i></i><i></i><em>alberciam-case-study.vercel.app</em></span>
+            <img src="assets/img/shots/alberciam.webp" alt="Page d'Alberciam" width="1280" height="800" loading="lazy">
+          </a>
+          <div class="projet-corps">
+            <p class="projet-type">PWA · Gestion des ventes · Guinée</p>
+            <h3>Alberciam</h3>
+            <p>Gestion des ventes d'un commerce de campus : installable sur téléphone, notifications, synchronisation en ligne, application Android signée.</p>
+            <ul class="pile"><li>React</li><li>Vite</li><li>Supabase</li><li>PWA</li></ul>
+            <p class="liens"><a href="https://alberciam-case-study.vercel.app/" target="_blank" rel="noopener noreferrer">Étude de cas ↗</a><span>Code privé</span></p>
+          </div>
+        </article>
+
+        <article class="projet reveal">
+          <a class="projet-ecran" href="https://superlife-app.vercel.app/portfolio" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir la démo de Superlife Assistant">
+            <span class="navig" aria-hidden="true"><i></i><i></i><i></i><em>superlife-app.vercel.app</em></span>
+            <img src="assets/img/shots/superlife.webp" alt="Page de Superlife Assistant" width="1280" height="800" loading="lazy">
+          </a>
+          <div class="projet-corps">
+            <p class="projet-type">Web · Backend · Afrique de l'Ouest</p>
+            <h3>Superlife Assistant</h3>
+            <p>Plateforme d'un réseau de distribution : comptes sécurisés, boîte de réception unifiée, portefeuille de points, abonnements, tâches planifiées.</p>
+            <ul class="pile"><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>PWA</li></ul>
+            <p class="liens"><a href="https://superlife-app.vercel.app/portfolio" target="_blank" rel="noopener noreferrer">Étude de cas ↗</a><span>Code privé</span></p>
+          </div>
+        </article>
+
+        <article class="projet reveal">
+          <a class="projet-ecran" href="https://superlife-stokiste.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir SuperLife Stockiste">
+            <span class="navig" aria-hidden="true"><i></i><i></i><i></i><em>superlife-stokiste.vercel.app</em></span>
+            <img src="assets/img/shots/stockiste.webp" alt="Connexion de SuperLife Stockiste" width="1280" height="800" loading="lazy">
+          </a>
+          <div class="projet-corps">
+            <p class="projet-type">Web · Logistique</p>
+            <h3>SuperLife Stockiste</h3>
+            <p>Retraits de colis : vérification des reçus PDF, remise avec signature, historique, et un espace où chaque partenaire suit son reçu.</p>
+            <ul class="pile"><li>Next.js</li><li>TypeScript</li><li>Prisma</li><li>PostgreSQL</li></ul>
+            <p class="liens"><a href="https://superlife-stokiste.vercel.app/" target="_blank" rel="noopener noreferrer">Application ↗</a><span>Code privé</span></p>
+          </div>
+        </article>
+
+        <article class="projet reveal">
+          <a class="projet-ecran" href="https://barry-koumy.github.io/webguinnee/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir la démo de WEB GUINEE">
+            <span class="navig" aria-hidden="true"><i></i><i></i><i></i><em>barry-koumy.github.io/webguinnee</em></span>
+            <img src="assets/img/shots/webguinee.webp" alt="Accueil de WebGuinée" width="1280" height="800" loading="lazy">
+          </a>
+          <div class="projet-corps">
+            <p class="projet-type">Web · Patrimoine · Open source</p>
+            <h3>WEB GUINEE</h3>
+            <p>Bibliothèque numérique du Fouta-Djallon : 227 ouvrages et 62 auteurs, à parcourir par auteur, par région et par rubrique.</p>
+            <ul class="pile"><li>React</li><li>Vite</li><li>React Router</li></ul>
+            <p class="liens"><a href="https://barry-koumy.github.io/webguinnee/" target="_blank" rel="noopener noreferrer">Démo ↗</a><a href="https://github.com/Barry-Koumy/webguinnee" target="_blank" rel="noopener noreferrer">Code ↗</a></p>
+          </div>
+        </article>
+
+        <article class="projet reveal">
+          <a class="projet-ecran" href="https://barry-koumy.github.io/Sermons/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir la démo de la Bibliothèque de Sermons">
+            <span class="navig" aria-hidden="true"><i></i><i></i><i></i><em>barry-koumy.github.io/Sermons</em></span>
+            <img src="assets/img/shots/sermons.webp" alt="Accueil de la Bibliothèque de Sermons" width="1280" height="800" loading="lazy">
+          </a>
+          <div class="projet-corps">
+            <p class="projet-type">Mobile · Français / arabe · Open source</p>
+            <h3>Bibliothèque de Sermons</h3>
+            <p>Sermons en français et en arabe, lecteur PDF intégré, recherche, interface entièrement traduite. Publiée en application Android signée.</p>
+            <ul class="pile"><li>React</li><li>TypeScript</li><li>pdf.js</li><li>Capacitor</li></ul>
+            <p class="liens"><a href="https://barry-koumy.github.io/Sermons/" target="_blank" rel="noopener noreferrer">Démo ↗</a><a href="https://github.com/Barry-Koumy/Sermons" target="_blank" rel="noopener noreferrer">Code ↗</a></p>
+          </div>
+        </article>
+
+        <article class="projet projet-appel reveal">
+          <p class="label">Votre projet ici ?</p>
+          <h3>Une boutique, une école, une association, une idée d'application ?</h3>
+          <p>Je vous montre une première maquette rapidement, puis une version en ligne à chaque étape.</p>
+          <a class="btn btn-or" href="#contact">Parlons-en <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
     </div>
+  </section>
 
-    <div class="projects-grid">
-      <article class="project-card reveal">
-        <div class="project-thumb thumb-1">
-          <img src="assets/img/projects/famou.png" alt="Logo FAMOU" width="76" height="76" loading="lazy">
-        </div>
-        <div class="project-body">
-          <p class="project-type">Ma startup • Fondateur</p>
-          <h3 class="project-title">FAMOU — Gestion des commerces</h3>
-          <p class="project-desc">Suite de gestion pour les commerces guinéens, conçue et développée seul : caisse, stock, crédits clients, trésorerie, équipe et rapports. Éditions Commerce, Pharmacie, Dettes et Plusieurs boutiques. <strong>Publiée sur le Microsoft Store</strong> et le web, Android en test, déjà des clients abonnés.</p>
-          <div class="project-foot">
-            <ul class="project-stack">
-              <li class="stack-tag">React</li>
-              <li class="stack-tag">Vite</li>
-              <li class="stack-tag">Supabase</li>
-              <li class="stack-tag">PWA</li>
-            </ul>
-            <div class="project-links">
-              <a class="project-link" href="https://famou.vercel.app/"
-                 target="_blank" rel="noopener noreferrer"
-                 aria-label="Voir le site de FAMOU">Site <span aria-hidden="true">↗</span></a>
-              <a class="project-link" href="https://apps.microsoft.com/detail/9N7GZ2SN37P1"
-                 target="_blank" rel="noopener noreferrer"
-                 aria-label="FAMOU sur le Microsoft Store">Microsoft Store <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-        </div>
-      </article>
+  <!-- ══════════ SERVICES ══════════ -->
+  <section id="services" class="section section-alt">
+    <div class="wrap">
+      <div class="entete reveal">
+        <p class="label">Ce que je fais pour vous</p>
+        <h2>Du premier croquis à l'application dans la poche de vos clients.</h2>
+      </div>
 
-      <article class="project-card reveal">
-        <div class="project-thumb thumb-2">
-          <img src="assets/img/projects/alberciam.png" alt="Logo Alberciam" width="76" height="76" loading="lazy">
-        </div>
-        <div class="project-body">
-          <p class="project-type">PWA • Gestion des ventes</p>
-          <h3 class="project-title">Alberciam</h3>
-          <p class="project-desc">PWA de gestion des ventes déployée pour un campus en Guinée : installable sur mobile, notifications locales, synchronisation Supabase, également distribuée en application Android signée.</p>
-          <div class="project-foot">
-            <ul class="project-stack">
-              <li class="stack-tag">React</li>
-              <li class="stack-tag">Vite</li>
-              <li class="stack-tag">Supabase</li>
-              <li class="stack-tag">PWA</li>
-            </ul>
-            <div class="project-links">
-              <a class="project-link" href="https://alberciam-case-study.vercel.app/"
-                 target="_blank" rel="noopener noreferrer"
-                 aria-label="Voir la démo en ligne de Alberciam">Démo <span aria-hidden="true">↗</span></a>
-              <span class="project-status">Dépôt privé</span>
-            </div>
-          </div>
-        </div>
-      </article>
+      <div class="services">
+        <article class="service reveal">
+          <span class="num">01</span>
+          <h3>Applications web</h3>
+          <p>Sites, tableaux de bord, outils de gestion sur mesure, rapides et clairs, même sur un vieux téléphone.</p>
+        </article>
+        <article class="service reveal">
+          <span class="num">02</span>
+          <h3>Mobile &amp; Windows</h3>
+          <p>Applications Android, PWA installables et logiciels Windows publiés sur le Microsoft Store.</p>
+        </article>
+        <article class="service reveal">
+          <span class="num">03</span>
+          <h3>Hors connexion</h3>
+          <p>Vos données restent sur l'appareil quand le réseau coupe, puis se synchronisent toutes seules.</p>
+        </article>
+        <article class="service reveal">
+          <span class="num">04</span>
+          <h3>Serveurs &amp; données</h3>
+          <p>API, bases PostgreSQL, comptes et rôles, sauvegardes, tâches automatiques planifiées.</p>
+        </article>
+      </div>
 
-      <article class="project-card reveal">
-        <div class="project-thumb thumb-3">
-          <img src="assets/img/projects/sermons.png" alt="Logo Bibliothèque de Sermons" width="76" height="76" loading="lazy">
-        </div>
-        <div class="project-body">
-          <p class="project-type">Mobile • Lecture</p>
-          <h3 class="project-title">Bibliothèque de Sermons</h3>
-          <p class="project-desc">Application de consultation de sermons bilingue français / arabe : lecteur PDF intégré, recherche et interface entièrement traduite. Publiée en APK et bundle Android signé (v1.2.0).</p>
-          <div class="project-foot">
-            <ul class="project-stack">
-              <li class="stack-tag">React</li>
-              <li class="stack-tag">TypeScript</li>
-              <li class="stack-tag">pdf.js</li>
-              <li class="stack-tag">Capacitor</li>
-            </ul>
-            <div class="project-links">
-              <a class="project-link" href="https://barry-koumy.github.io/Sermons/"
-                 target="_blank" rel="noopener noreferrer"
-                 aria-label="Voir la démo en ligne de Bibliothèque de Sermons">Démo <span aria-hidden="true">↗</span></a>
-              <a class="project-link project-link--muted" href="https://github.com/Barry-Koumy/Sermons"
-                 target="_blank" rel="noopener noreferrer"
-                 aria-label="Code source de Bibliothèque de Sermons sur GitHub">Code <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-        </div>
-      </article>
+      <ol class="etapes reveal" aria-label="Comment on travaille ensemble">
+        <li><b>On échange</b><span>WhatsApp ou visio : vous m'expliquez votre métier.</span></li>
+        <li><b>Je maquette</b><span>Vous voyez les écrans avant la moindre ligne de code.</span></li>
+        <li><b>Je livre par étapes</b><span>Une version en ligne à tester à chaque étape.</span></li>
+        <li><b>On lance</b><span>Mise en ligne, formation, puis suivi et améliorations.</span></li>
+      </ol>
+    </div>
+  </section>
 
-      <article class="project-card reveal">
-        <div class="project-thumb thumb-4">
-          <img src="assets/img/projects/superlife.png" alt="Logo Superlife Assistant" width="76" height="76" loading="lazy">
+  <!-- ══════════ PARCOURS ══════════ -->
+  <section id="parcours" class="section">
+    <div class="wrap parcours">
+      <div>
+        <div class="entete reveal">
+          <p class="label">Parcours</p>
+          <h2>Autodidacte, puis fondateur.</h2>
         </div>
-        <div class="project-body">
-          <p class="project-type">Web • Backend &amp; App</p>
-          <h3 class="project-title">Superlife Assistant</h3>
-          <p class="project-desc">Plateforme de gestion de comptes pour un réseau de distribution : authentification, boîte de réception unifiée, portefeuille de points, abonnements et quotas, espace leader. Backend Node/PostgreSQL avec tâches planifiées.</p>
-          <div class="project-foot">
-            <ul class="project-stack">
-              <li class="stack-tag">Node.js</li>
-              <li class="stack-tag">Express</li>
-              <li class="stack-tag">PostgreSQL</li>
-              <li class="stack-tag">PWA</li>
-            </ul>
-            <div class="project-links">
-              <a class="project-link" href="https://superlife-app.vercel.app/portfolio"
-                 target="_blank" rel="noopener noreferrer"
-                 aria-label="Voir la démo en ligne de Superlife Assistant">Démo <span aria-hidden="true">↗</span></a>
-              <span class="project-status">Dépôt privé</span>
-            </div>
-          </div>
-        </div>
-      </article>
+        <ol class="frise">
+          <li class="reveal"><time>2023</time><div><b>Premiers projets livrés</b><span>Applications web et mobiles pour des clients en Guinée. Études d'architecture à l'ISAU Conakry.</span></div></li>
+          <li class="reveal"><time>2026</time><div><b>Informatique en Turquie</b><span>Bilgisayar Bilimleri à la Karadeniz Teknik Üniversitesi, Trabzon.</span></div></li>
+          <li class="reveal"><time>Sept. 2026</time><div><b>Lancement de FAMOU</b><span>Commerce, Pharmacie, Dettes, puis Plusieurs boutiques. Premiers clients abonnés.</span></div></li>
+          <li class="reveal"><time>Oct. 2026</time><div><b>Microsoft Store</b><span>FAMOU publié pour Windows, application Android en test.</span></div></li>
+          <li class="reveal actuel"><time>Nov. 2026</time><div><b>Hackathon Future Champions</b><span>Candidature de FAMOU pour équiper des milliers de commerçants guinéens.</span></div></li>
+        </ol>
+      </div>
 
-      <article class="project-card reveal">
-        <div class="project-thumb thumb-6">
-          <img src="assets/img/projects/superlife.png" alt="Logo SuperLife Stockiste" width="76" height="76" loading="lazy">
-        </div>
-        <div class="project-body">
-          <p class="project-type">Web • Logistique &amp; Stock</p>
-          <h3 class="project-title">SuperLife Stockiste</h3>
-          <p class="project-desc">Gestion des retraits de colis pour un réseau de distribution : espace stockiste (vérification des reçus PDF, remise avec signature, historique) et espace partenaire pour suivre le statut de son reçu. Stockage des PDF sur Supabase avec purge automatique planifiée.</p>
-          <div class="project-foot">
-            <ul class="project-stack">
-              <li class="stack-tag">Next.js 16</li>
-              <li class="stack-tag">TypeScript</li>
-              <li class="stack-tag">Prisma</li>
-              <li class="stack-tag">PostgreSQL</li>
-            </ul>
-            <div class="project-links">
-              <a class="project-link" href="https://superlife-stokiste.vercel.app/"
-                 target="_blank" rel="noopener noreferrer"
-                 aria-label="Voir la démo en ligne de SuperLife Stockiste">Démo <span aria-hidden="true">↗</span></a>
-              <span class="project-status">Dépôt privé</span>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <article class="project-card reveal">
-        <div class="project-thumb thumb-5" aria-hidden="true">📚</div>
-        <div class="project-body">
-          <p class="project-type">Web • Bibliothèque numérique</p>
-          <h3 class="project-title">WEB GUINEE</h3>
-          <p class="project-desc">Bibliothèque numérique du patrimoine du Fouta-Djallon : catalogue de 227 ouvrages et 62 auteurs, navigation par auteur et par rubrique.</p>
-          <div class="project-foot">
-            <ul class="project-stack">
-              <li class="stack-tag">React</li>
-              <li class="stack-tag">Vite</li>
-              <li class="stack-tag">React Router</li>
-            </ul>
-            <div class="project-links">
-              <a class="project-link" href="https://barry-koumy.github.io/webguinnee/"
-                 target="_blank" rel="noopener noreferrer"
-                 aria-label="Voir la démo en ligne de WEB GUINEE">Démo <span aria-hidden="true">↗</span></a>
-              <a class="project-link project-link--muted" href="https://github.com/Barry-Koumy/webguinnee"
-                 target="_blank" rel="noopener noreferrer"
-                 aria-label="Code source de WEB GUINEE sur GitHub">Code <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-        </div>
-      </article>
+      <aside class="competences reveal" aria-label="Compétences et langues">
+        <h3>Ma boîte à outils</h3>
+        <dl>
+          <dt>Frontend</dt><dd>React · Next.js · TypeScript · Vite · HTML/CSS</dd>
+          <dt>Mobile</dt><dd>React Native · Expo · Capacitor · PWA · Android signé</dd>
+          <dt>Backend</dt><dd>Node.js · Express · API REST · tâches planifiées</dd>
+          <dt>Données</dt><dd>PostgreSQL · Supabase · Prisma · Dexie</dd>
+          <dt>Qualité</dt><dd>Git · tests automatisés Playwright · Vercel</dd>
+        </dl>
+        <h3>Langues</h3>
+        <ul class="langues">
+          <li><b>Poular</b> maternelle</li>
+          <li><b>Français</b> courant</li>
+          <li><b>Turc</b> courant</li>
+          <li><b>Anglais</b> technique</li>
+        </ul>
+      </aside>
     </div>
   </section>
 
   <!-- ══════════ CONTACT ══════════ -->
-  <section id="contact" class="section section--tight">
-    <div class="contact-box reveal">
-      <div>
-        <h2>Travaillons ensemble</h2>
-        <p>Tu as un projet web ou mobile ? Je suis disponible pour des missions freelance — court ou long terme.</p>
-        <a class="btn-primary" href="mailto:barrymohamadoucire@gmail.com?subject=Projet%20freelance">Discutons de ton projet <span aria-hidden="true">↗</span></a>
-      </div>
+  <section id="contact" class="section">
+    <div class="wrap">
+      <div class="contact reveal">
+        <div class="contact-texte">
+          <p class="label">Contact</p>
+          <h2>Un projet ? Une idée ?<br><em>Parlons-en.</em></h2>
+          <p>Je réponds en général dans la journée, sur WhatsApp ou par e-mail. Je travaille à distance avec la Guinée et partout ailleurs.</p>
+          <div class="hero-btns">
+            <a class="btn btn-or" href="https://wa.me/905345191894" target="_blank" rel="noopener noreferrer">Écrire sur WhatsApp <span aria-hidden="true">↗</span></a>
+            <button class="btn btn-ligne copier" type="button" data-texte="barrymohamadoucire@gmail.com">Copier mon e-mail</button>
+          </div>
+        </div>
 
-      <ul class="contact-items">
-        <li>
-          <a class="contact-item" href="mailto:barrymohamadoucire@gmail.com">
-            <span class="contact-icon" aria-hidden="true">✉️</span>
-            <span class="contact-info">
-              <span class="contact-label">Email</span>
-              <span class="contact-val">barrymohamadoucire@gmail.com</span>
-            </span>
-          </a>
-        </li>
-        <li>
-          <a class="contact-item" href="https://wa.me/905345191894" target="_blank" rel="noopener noreferrer">
-            <span class="contact-icon" aria-hidden="true">💬</span>
-            <span class="contact-info">
-              <span class="contact-label">WhatsApp</span>
-              <span class="contact-val">+90 534 519 18 94</span>
-            </span>
-          </a>
-        </li>
-        <li>
-          <a class="contact-item" href="https://github.com/Barry-Koumy" target="_blank" rel="noopener noreferrer">
-            <span class="contact-icon" aria-hidden="true">🐙</span>
-            <span class="contact-info">
-              <span class="contact-label">GitHub</span>
-              <span class="contact-val">github.com/Barry-Koumy</span>
-            </span>
-          </a>
-        </li>
-        <li>
-          <a class="contact-item" href="https://www.linkedin.com/in/mohamadou-cire-barry-681059427" target="_blank" rel="noopener noreferrer">
-            <span class="contact-icon" aria-hidden="true">💼</span>
-            <span class="contact-info">
-              <span class="contact-label">LinkedIn</span>
-              <span class="contact-val">linkedin.com/in/mohamadou-cire-barry</span>
-            </span>
-          </a>
-        </li>
-      </ul>
+        <ul class="contact-liens">
+          <li><a href="mailto:barrymohamadoucire@gmail.com"><span>E-mail</span><b>barrymohamadoucire@gmail.com</b></a></li>
+          <li><a href="https://wa.me/905345191894" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span><b>+90 534 519 18 94</b></a></li>
+          <li><a href="https://www.linkedin.com/in/mohamadou-cire-barry-681059427" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><b>mohamadou-cire-barry</b></a></li>
+          <li><a href="https://github.com/Barry-Koumy" target="_blank" rel="noopener noreferrer"><span>GitHub</span><b>Barry-Koumy</b></a></li>
+          <li><a href="assets/CV-Mohamadou-Cire-Barry.pdf" target="_blank" rel="noopener"><span>CV</span><b>Télécharger le PDF</b></a></li>
+        </ul>
+      </div>
     </div>
   </section>
 
 </main>
 
-<footer>
-  <p>© <span id="year">2026</span> Mohamadou Ciré Barry — Barry Koumy</p>
-  <p>Développeur Fullstack &amp; Mobile Freelance</p>
+<footer class="pied">
+  <div class="wrap pied-grille">
+    <p>© <span id="year">2026</span> Mohamadou Ciré Barry · Barry Koumy</p>
+    <p>Fait main, de Trabzon à Conakry.</p>
+  </div>
 </footer>
 
 <script src="js/main.js"></script>
